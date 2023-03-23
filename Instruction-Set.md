@@ -1,18 +1,14 @@
 ### Instruction Set
 
 Notes:
-Some registers are constant and present regardless of configuration.
-
-The $acc register stores the result of mathematical operations.
-
-The $t register stores the result of test operations.
-
-The $s registers ($s0, $s1, etc.) are stack registers and will vary in count depending on configuration.
+Some registers are constant and present regardless of configuration.  
+The $acc register stores the result of mathematical operations.  
+The $t register stores the result of test operations.  
+The $s registers ($s0, $s1, etc.) are stack registers and will vary in count depending on configuration.  
 
 
-Argument Types
-
-Arguments with the same shorthand letter can be used interchangeably
+Argument Types  
+Arguments with the same shorthand letter can be used interchangeably  
 
 
 Name | Shorthand | Signature | Description
