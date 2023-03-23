@@ -4,7 +4,12 @@ Notes:
 Some registers are constant and present regardless of configuration.  
 The $acc register stores the result of mathematical operations.  
 The $t register stores the result of test operations.  
+The $ra register holds the line that a jump return instruction will jump to
+The $r register holds a value returned from a jump return instruction
 The $s registers ($s0, $s1, etc.) are stack registers and will vary in count depending on configuration.  
+  
+Any time a jump or branch instruction requires a label, a constant or register can be used instead  
+This will jump to the first instruction on or after the line specified by index or label  
 
 
 Argument Types  
@@ -23,10 +28,20 @@ Hex Constant | **C** | `0xFF99` | Hexadecimal constants are one way of expressin
 Integer Constant | **C** | `155` | Integer constants are one way of expressing constant values
 
 
-Name | Calling Code | Signature | Description
-:--- | :--- | :--- | ---:
-Move | `mov` | **R, R/C** | Copies a value from B to A
-Add | `add` | **R/C, R/C** | Adds two values together and stores them in the accumulator
-Subtract | `sub` | **R/C, R/C** | Subtracts B from A and stores the result in the accumulator
-Multiply | `mul` | **R/C, R/C** | Multiplies A and B and stores the result in the accumulator
-Divide | `div` | **R/C, R/C** | Divides A by B (Floor) and stores the result in the accumulator.
+Name | Calling Code | Signature | Description | Category
+:--- | :--- | :--- | ---: | :---
+Move | `mov` | **R, R/C** | Copies a value from B to A | None
+Add | `add` | **R/C, R/C** | Adds two values together | Mathematical
+Subtract | `sub` | **R/C, R/C** | Subtracts B from A | Mathematical
+Multiply | `mul` | **R/C, R/C** | Multiplies A and B | Mathematical
+Divide | `div` | **R/C, R/C** | Divides A by B (Floor) | Mathematical
+Test are equal | `teq` | **R/C, R/C** | Tests to see if two values are equal | Test
+Test not equal | `tne` | **R/C, R/C** | Tests to see if two values are not equal | Test
+Test greater than | `tgt` | **R/C, R/C** | Tests to see if A is greater than B | Test
+Test less than | `tlt` | **R/C, R/C** | Tests to see if A is less than B | Test
+Branch are equal | `beq` | **L/R/C, R/C, R/C** | Jumps to the label if A is equal to B | Branch
+Branch not equal | `bne` | **L/R/C, R/C, R/C** | Jumps to the label if A is not equal to B | Branch
+Branch greater than | `bgt` | **L/R/C, R/C, R/C** | Jumps to the label if A is greater than B | Branch
+Branch less than | `blt` | **L/R/C, R/C, R/C** | Jumps to the label if B is greater than A | Branch
+Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
+Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
