@@ -1,5 +1,11 @@
 ### Instruction Set
 
+Notes:
+Some registers are constant and present regardless of configuration.
+The $acc register stores the result of mathematical operations.
+The $t register stores the result of test operations.
+The $s registers ($s0, $s1, etc.) are stack registers and will vary in count depending on configuration.
+
 Argument Types
 Arguments with the same shorthand letter can be used interchangeably
 
@@ -18,3 +24,6 @@ Name | Calling Code | Signature | Description
 :--- | :--- | :--- | ---:
 Move | `mov` | **R, R/C** | Copies a value from B to A
 Add | `add` | **R/C, R/C** | Adds two values together and stores them in the accumulator
+Subtract | `sub` | **R/C, R/C** | Subtracts B from A and stores the result in the accumulator
+Multiply | `mul` | **R/C, R/C** | Multiplies A and B and stores the result in the accumulator
+Divide | `div` | **R/C, R/C** | Divides A by B (Floor) and stores the result in the accumulator.
