@@ -50,6 +50,6 @@ Branch less than | `blt` | **L/R/C, R/C, R/C** | Jumps to the label if B is grea
 Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
 Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
 Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra | Jump
-Set Pin(s) | `set` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
+Set Pin(s) | `stp` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
 Clear Pin(s) | `clp` | **P/M** | Sets a pin or range of pins to false | Pin
-Load Pin(s) | `ldp` | **P/M** | Without clearing the accumulator, sets the least significant bits to those found on the input pin(s) | Pin
+Load Pin(s) | `ldp` | **R, P/M** | Without clearing A, sets the least significant bits to those found on the input pin(s) | Pin
