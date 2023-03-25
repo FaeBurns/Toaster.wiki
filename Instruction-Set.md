@@ -11,6 +11,8 @@ The $s registers ($s0, $s1, etc.) are stack registers and will vary in count dep
 Any time a jump or branch instruction requires a label, a constant or register can be used instead  
 This will jump to the first instruction on or after the line specified by index or label  
 
+Arguments followed by a question mark are optional  
+
 
 Argument Types  
 Arguments with the same shorthand letter can be used interchangeably  
@@ -30,7 +32,9 @@ Integer Constant | **C** | `155` | Integer constants are one way of expressing c
 
 Name | Calling Code | Signature | Description | Category
 :--- | :--- | :--- | ---: | :---
-Move | `mov` | **R, R/C** | Copies a value from B to A | None
+Move | `mov` | **R, R/C** | Copies a value from B to A | Move
+Move shift right | `msr` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the right | Move
+Move shift left | `msl` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the left | Move
 Add | `add` | **R/C, R/C** | Adds two values together | Mathematical
 Subtract | `sub` | **R/C, R/C** | Subtracts B from A | Mathematical
 Multiply | `mul` | **R/C, R/C** | Multiplies A and B | Mathematical
@@ -45,3 +49,7 @@ Branch greater than | `bgt` | **L/R/C, R/C, R/C** | Jumps to the label if A is g
 Branch less than | `blt` | **L/R/C, R/C, R/C** | Jumps to the label if B is greater than A | Branch
 Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
 Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
+Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra | Jump
+Set Pin(s) | `set` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
+Clear Pin(s) | `clp` | **P/M** | Sets a pin or range of pins to false | Pin
+Load Pin(s) | `ldp` | **P/M** | Without clearing the accumulator, sets the least significant bits to those found on the input pin(s) | Pin
