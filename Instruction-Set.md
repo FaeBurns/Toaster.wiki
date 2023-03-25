@@ -18,7 +18,7 @@ Argument Types
 Arguments with the same shorthand letter can be used interchangeably  
 
 
-Name | Shorthand | Signature | Description
+Name | Shorthand | Example| Description
 :--- | :---: | :--- | ---:
 Register | **R** | `$name` | Registers can hold a 16 bit value ranging from 0 to 65535
 Pin | **P** | `.p0` | Pins can send and receive boolean values
