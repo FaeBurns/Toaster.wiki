@@ -5,7 +5,7 @@ Some registers are constant and present regardless of configuration.
 The $acc register stores the result of mathematical operations.  
 The $t register stores the result of test operations.  
 The $ra register holds the line that a jump return instruction will jump to
-The $r register holds a value returned from a jump return instruction
+The $rv register holds a value returned from a jump return instruction
 The $s registers ($s0, $s1, etc.) are stack registers and will vary in count depending on configuration.  
   
 Any time a jump or branch instruction requires a label, a constant or register can be used instead  
@@ -49,7 +49,7 @@ Branch greater than | `bgt` | **L/R/C, R/C, R/C** | Jumps to the label if A is g
 Branch less than | `blt` | **L/R/C, R/C, R/C** | Jumps to the label if B is greater than A | Branch
 Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
 Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
-Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra | Jump
+Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra <br> If an argument is supplied the value will be stored in $rv | Jump
 Set Pin(s) | `stp` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
 Clear Pin(s) | `clp` | **P/M** | Sets a pin or range of pins to false | Pin
 Load Pin(s) | `ldp` | **R, P/M** | Without clearing A, sets the least significant bits to those found on the input pin(s) | Pin
