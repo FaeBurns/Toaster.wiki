@@ -35,10 +35,10 @@ Name | Calling Code | Signature | Description | Category
 Move | `mov` | **R, R/C** | Copies a value from B to A | Move
 Move shift right | `msr` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the right | Move
 Move shift left | `msl` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the left | Move
-Add | `add` | **R/C, R/C** | Adds two values together | Mathematical
-Subtract | `sub` | **R/C, R/C** | Subtracts B from A | Mathematical
-Multiply | `mul` | **R/C, R/C** | Multiplies A and B | Mathematical
-Divide | `div` | **R/C, R/C** | Divides A by B (Floor) | Mathematical
+Add | `add` | **R/C, R/C?** | Adds two values together | Mathematical
+Subtract | `sub` | **R/C, R/C?** | Subtracts B from A | Mathematical
+Multiply | `mul` | **R/C, R/C?** | Multiplies A and B | Mathematical
+Divide | `div` | **R/C, R/C?** | Divides A by B (Floor) | Mathematical
 Test are equal | `teq` | **R/C, R/C** | Tests to see if two values are equal | Test
 Test not equal | `tne` | **R/C, R/C** | Tests to see if two values are not equal | Test
 Test greater than | `tgt` | **R/C, R/C** | Tests to see if A is greater than B | Test
