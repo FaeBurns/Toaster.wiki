@@ -35,10 +35,10 @@ Name | Calling Code | Signature | Description | Category
 Move | `mov` | **R, R/C** | Copies a value from B to A | Move
 Move shift right | `msr` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the right | Move
 Move shift left | `msl` | **R, R/C, R/C** | Copies a value from B to A while shifting it C bits to the left | Move
-OR | `ior` | **R, R/C, R/C** | Executes an OR operation on values B and C then moves the result into A | Move
-AND | `and` | **R, R/C, R/C** | Executes an AND operation on values B and C then moves the result into A | Move
-XOR | `xor` | **R, R/C, R/C** | Executes an XOR operation on values B and C then moves the result into A | Move
-NOT | `not` | **R, R/C** | Inverts the bits of B then moves the result into A | Move
+OR | `ior` | **R, R/C** | Executes an OR operation on A and B then moves the result into A | Move
+AND | `and` | **R, R/C** | Executes an AND operation on A and B then moves the result into A | Move
+XOR | `xor` | **R, R/C** | Executes an XOR operation on A and B then moves the result into A | Move
+NOT | `not` | **R** | Inverts the bits in the target register | Move
 Add | `add` | **R/C, R/C?** | Adds two values together | Mathematical
 Subtract | `sub` | **R/C, R/C?** | Subtracts B from A | Mathematical
 Multiply | `mul` | **R/C, R/C?** | Multiplies A and B | Mathematical
