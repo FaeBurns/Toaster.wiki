@@ -23,7 +23,7 @@ Name | Shorthand | Example| Description
 Register | **R** | `$name` | Registers can hold a 16 bit value ranging from 0 to 65535
 Pin | **P** | `.p0` | Pins can send and receive boolean values
 Pin Range | **M** | `.p0..p19` | Pin Ranges define a range of pins via a start and end index
-Pin Length | **M** | `.p0::20` | Pin Lengths define a range of pins via a start index and length
+Pin Length | **M** | `.p0:20` | Pin Lengths define a range of pins via a start index and length
 Label | **L** | `:name` | Labels define a named location for the program to jump to
 Binary Constant | **C** | `0b10011001` | Binary constants are one way of expressing constant values
 Hex Constant | **C** | `0xFF99` | Hexadecimal constants are one way of expressing constant values
