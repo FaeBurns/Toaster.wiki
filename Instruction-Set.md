@@ -55,6 +55,5 @@ Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
 Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
 Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra <br> If an argument is supplied the value will be stored in $rv | Jump
 Set Pin(s) | `stp` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
-Set Pin(s) high | `sph` | **P/M** | Sets a pin or range of pins to all high bits | Pin
-Set Pin(s) low | `spl` | **P/M** | Sets a pin or range of pins to false | Pin
+Set Pin(s) low | `stl` | **P/M** | Sets a pin or range of pins to false | Pin
 Load Pin(s) | `ldp` | **R, P/M** | Without clearing A, sets the least significant bits to those found on the input pin(s) | Pin
