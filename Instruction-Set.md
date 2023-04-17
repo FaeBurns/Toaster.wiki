@@ -54,6 +54,8 @@ Branch less than | `blt` | **L/R/C, R/C, R/C** | Jumps to the label if B is grea
 Jump | `jmp` | **L/R/C** | Jumps to the label | Jump
 Jump set return | `jsr` | **L/R/C** | Jumps to the label and sets the $ra register to the next line <br> Adds a new frame to the stack | Jump
 Return | `ret` | **R/C?** | Pops a frame off the stack and jumps to $ra <br> If an argument is supplied the value will be stored in $rv | Jump
+Return if true | `rit` | **R/C?** | Pops a frame of the stack and jumps to $ra if $t is 1 <br> If an argument is supplied the value will be stored in $rv | Jump
+Return if false | `rif` | **R/C?** | Pops a frame of the stack and jumps to $ra if $t is 0 <br> If an argument is supplied the value will be stored in $rv | Jump
 Set Pin(s) | `stp` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
 Set Pin(s) low | `stl` | **P/M** | Sets a pin or range of pins to false | Pin
 Load Pin(s) | `ldp` | **R, P/M** | Without clearing A, sets the least significant bits to those found on the input pin(s) | Pin
