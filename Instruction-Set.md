@@ -59,4 +59,4 @@ Return if false | `rif` | **R/C?** | Pops a frame of the stack and jumps to $ra 
 Set Pin(s) | `stp` | **P/M, R/C** | Sets a pin or range of pins to the bits found in B | Pin
 Set Pin(s) low | `stl` | **P/M** | Sets a pin or range of pins to false | Pin
 Load Pin(s) | `ldp` | **R, P/M** | Without clearing A, sets the least significant bits to those found on the input pin(s) | Pin
-Sleep | `slp` | **R/C** | Sleep for the n ticks | 
+Sleep | `slp` | **R/C** | Sleep for the n ticks | Flow
